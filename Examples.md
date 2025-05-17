@@ -1,9 +1,11 @@
+<p align="left">
+  <img src="assets/logo-nexmediator.png" alt="NexMediator Logo" width="100"/>
+</p>
+
 # 📦 Real Examples (AuctionBoardGame)
 
 This section contains real and complete examples from the `AuctionBoardGame` demo application.  
 They demonstrate how NexMediator handles CQRS, validation, caching, transactions, notifications and more — using real interfaces and pipeline behaviors.
-
----
 
 ## ⚙️ Service Registration
 
@@ -22,7 +24,7 @@ builder.Services.AddNexMediator(options =>
 });
 ```
 
----
+
 
 ## 🛠️ Command: CreateAuctionCommand
 
@@ -67,7 +69,6 @@ public class CreateAuctionHandler : INexRequestHandler<CreateAuctionCommand, Res
 }
 ```
 
----
 
 ## 🔐 Command: CloseAuctionCommand (with Transaction)
 
@@ -98,7 +99,6 @@ public class CloseAuctionHandler : INexRequestHandler<CloseAuctionCommand, Resul
 }
 ```
 
----
 
 ## 📄 Query: GetAllAuctionsQuery (with Pagination + Caching)
 
@@ -133,7 +133,7 @@ public class GetAllAuctionsHandler : INexRequestHandler<GetAllAuctionsQuery, Res
 }
 ```
 
----
+
 
 ## 📄 Query: GetAuctionBidsQuery
 
@@ -156,7 +156,7 @@ public class GetAuctionBidsHandler : INexRequestHandler<GetAuctionBidsQuery, Res
 }
 ```
 
----
+
 
 ## 📣 Notification: AuctionCreatedNotification
 
@@ -172,7 +172,7 @@ public class AuctionCreatedCacheInvalidationHandler : INexNotificationHandler<Au
 }
 ```
 
----
+
 
 ## 📣 Notification: BidPlacedNotification
 
@@ -191,7 +191,7 @@ public class EmailNotificationHandler : INexNotificationHandler<BidPlacedNotific
 }
 ```
 
----
+
 
 ## 🌐 Endpoints (Carter / Minimal API)
 
@@ -219,7 +219,7 @@ group.MapGet("/{auctionId}/bids", async (Guid auctionId, INexMediator nexMediato
 });
 ```
 
----
+
 
 ## 🧪 Bonus: Reusable Pagination Rules
 
@@ -243,6 +243,6 @@ public class GetAllAuctionsValidator : AbstractValidator<GetAllAuctionsQuery>
 }
 ```
 
----
+
 
 Next → [Behaviors and Middleware](Behaviors-and-Pipeline.md)

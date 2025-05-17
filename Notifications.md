@@ -1,10 +1,15 @@
+<p align="left">
+  <img src="assets/logo-nexmediator.png" alt="NexMediator Logo" width="100"/>
+</p>
+
+
 # 📣 Notifications
 
 NexMediator supports **publish-subscribe** style notifications using the `INexNotification` interface.
 
 This is useful for sending **fire-and-forget events** that are handled by one or more handlers — usually to trigger side effects.
 
----
+
 
 ## 🔄 What is a Notification?
 
@@ -14,7 +19,7 @@ A notification is:
 - Handled by one or more `INexNotificationHandler<T>`
 - Executed in **parallel by default**
 
----
+
 
 ## ✅ Publishing Notifications
 
@@ -26,7 +31,7 @@ await nexMediator.Publish(new AuctionCreatedNotification(auction.Id));
 
 All registered handlers for that notification type will be resolved and executed.
 
----
+
 
 ## 📦 Example 1: AuctionCreatedNotification
 
@@ -46,7 +51,7 @@ public class AuctionCreatedCacheInvalidationHandler : INexNotificationHandler<Au
 }
 ```
 
----
+
 
 ## 📦 Example 2: BidPlacedNotification
 
@@ -71,7 +76,7 @@ public class EmailNotificationHandler : INexNotificationHandler<BidPlacedNotific
 
 > ⚠️ All notification handlers are executed in **parallel by default**.
 
----
+
 
 ## 🔂 Advanced: Sequential Notification Dispatch (FIFO)
 
@@ -118,7 +123,7 @@ public class NotificationDispatcher : INexNotificationHandler<DomainEventsWrappe
 await nexMediator.Publish(new DomainEventsWrapper(myEvents));
 ```
 
----
+
 
 ## 🧪 Bonus: No special registration needed
 
@@ -132,7 +137,7 @@ public class EmailNotificationHandler : INexNotificationHandler<BidPlacedNotific
 
 NexMediator will find and invoke it automatically.
 
----
+
 
 Notifications are powerful for triggering side effects and decoupling responsibilities from request handlers.
 

@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="assets/logo-nexmediator.png" alt="NexMediator Logo" width="100"/>
+</p>
+
 # 🤝 Contributing to NexMediator
 
 We welcome contributions of all types — from fixing typos to building new features or improving documentation.
@@ -26,7 +30,7 @@ Even if you're not ready to contribute code yet, you can:
 2. Clone your fork locally:
 
 ```bash
-git clone https://github.com/your-username/NexMediator.git
+git clone https://github.com/vagnerjsmello/NexMediator.git
 ```
 
 ### Step 2 — Create a Branch
@@ -67,7 +71,7 @@ git push -u origin feature/<your-feature>
 
 Then open a **Pull Request to the `develop` branch** with a clear description.
 
----
+
 
 ## 🧪 Tests and Docs
 
@@ -78,7 +82,7 @@ If you add a new behavior, command, or pattern:
 
 We aim to keep NexMediator **lean, composable, and focused** — so contribute in ways that improve usability or extensibility.
 
----
+
 
 ## ✅ Branch Strategy
 
@@ -88,12 +92,15 @@ We aim to keep NexMediator **lean, composable, and focused** — so contribute i
 | `develop`     | Active development integration   |
 | `feature/*`   | Individual features or fixes     |
 
----
+
 
 ## 💬 Questions or Suggestions?
 
 Open an issue with your idea, question, or proposal. We're happy to discuss improvements.
 
----
 
-Thank you for making NexMediator better!
+
+Thank you for making NexMediator better! 
+
+Vagner Mello
+May, 06, 2025

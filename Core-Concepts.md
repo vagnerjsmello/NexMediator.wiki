@@ -1,10 +1,14 @@
+<p align="left">
+  <img src="assets/logo-nexmediator.png" alt="NexMediator Logo" width="100"/>
+</p>
+
 # 🧱 Core Concepts
 
 NexMediator is designed to support clean CQRS architecture with strongly-typed components.
 
 Here are the main interfaces you'll use:
 
----
+
 
 ## 🔁 Requests
 
@@ -15,7 +19,7 @@ Here are the main interfaces you'll use:
 | `INexQuery<TResponse>`   | Queries that read data (read-only) |
 | `INexStreamRequest<T>`   | Requests that stream async results (`IAsyncEnumerable<T>`) |
 
----
+
 
 ## ✅ Generic Example: Command
 
@@ -35,7 +39,6 @@ public class CreateUserHandler : INexRequestHandler<CreateUserCommand, UserDto>
 var result = await nexMediator.Send(new CreateUserCommand("Jane", "jane@example.com"));
 ```
 
----
 
 ## 🔎 Generic Example: Query
 
@@ -54,7 +57,7 @@ public class GetUserHandler : INexRequestHandler<GetUserQuery, UserDto>
 var result = await nexMediator.Send(new GetUserQuery(Guid.Parse("...")));
 ```
 
----
+
 
 ## 📣 Generic Example: Notification
 
@@ -74,7 +77,7 @@ public class EmailSender : INexNotificationHandler<SendEmailToUserNotification>
 await nexMediator.Publish(new SendEmailToUserNotification("jane@example.com", "Welcome", "Thanks for joining!"));
 ```
 
----
+
 
 ## 📡 Generic Example: Stream
 
@@ -106,7 +109,7 @@ await foreach (var user in nexMediator.Stream(new StreamUsersRequest(), cancella
 }
 ```
 
----
+
 
 ## 🧪 Result Pattern (from example project)
 
@@ -127,6 +130,6 @@ return Result<UserDto>.NotFound("User not found");
 
 It simplifies error handling and makes it easier to return consistent API responses.
 
----
+
 
 Next: [Examples](Examples.md)

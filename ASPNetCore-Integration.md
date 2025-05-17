@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="assets/logo-nexmediator.png" alt="NexMediator Logo" width="100"/>
+</p>
+
 # 🔧 ASP.NET Core Integration
 
 NexMediator integrates seamlessly into ASP.NET Core applications using standard `IServiceCollection` and `INexMediator` injection.
@@ -10,7 +14,6 @@ It works perfectly with:
 - Console Apps
 - gRPC or any .NET DI-based project
 
----
 
 ## ✅ Quick Start
 
@@ -25,7 +28,6 @@ This registers the mediator engine and scans for request and notification handle
 > 📘 Want to enable validation, logging, caching or transactions?  
 > See: [Behaviors and Pipeline](Behaviors-and-Pipeline.md) and [Examples](Examples.md)
 
----
 
 ## 🧩 Full Setup Example
 
@@ -46,7 +48,6 @@ builder.Services.AddNexMediator(options =>
 });
 ```
 
----
 
 ## 🧩 Middleware Setup
 
@@ -59,7 +60,6 @@ app.UseGlobalExceptionHandling();
 
 These are optional but recommended for observability and developer experience.
 
----
 
 ## 📍 Minimal API + NexMediator
 
@@ -79,7 +79,6 @@ Works with:
 - Publish (notifications)
 - Stream (IAsyncEnumerable<T>)
 
----
 
 ## 🧪 Console App or Worker Example
 
@@ -94,7 +93,6 @@ var nexMediator = provider.GetRequiredService<INexMediator>();
 var result = await nexMediator.Send(new CreateAuctionCommand(...));
 ```
 
----
 
 ## 💡 Final Notes
 
@@ -102,4 +100,4 @@ var result = await nexMediator.Send(new CreateAuctionCommand(...));
 - Works in hosted services, background jobs, tests, or microservices
 - Behaviors and pipeline run exactly the same in all environments
 
-Back → [Notifications](Notifications.md)
+Next step → [Contributing](Contributing.md)

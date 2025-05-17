@@ -1,3 +1,8 @@
+<p align="left">
+  <img src="assets/logo-nexmediator.png" alt="NexMediator Logo" width="100"/>
+</p>
+
+
 # 📡 Streaming with INexStreamRequest
 
 NexMediator supports streaming responses using `IAsyncEnumerable<T>` through the interface `INexStreamRequest<T>`.
@@ -8,13 +13,11 @@ This is useful for:
 - Server push scenarios
 - UI updates that consume live streams
 
----
 
 ## 🧩 What is INexStreamRequest?
 
 It works like a query, but instead of returning a single result, it returns a stream of values asynchronously.
 
----
 
 ## 📦 Example: StreamAuctionsEndingSoon
 
@@ -48,7 +51,6 @@ public class StreamAuctionsEndingSoonHandler : INexStreamRequestHandler<StreamAu
 }
 ```
 
----
 
 ## 🧪 DTO used
 
@@ -56,7 +58,6 @@ public class StreamAuctionsEndingSoonHandler : INexStreamRequestHandler<StreamAu
 public record AuctionSummaryDto(Guid Id, string Title, DateTime EndDate);
 ```
 
----
 
 ## 🧬 Sample usage in controller
 
@@ -67,7 +68,6 @@ await foreach (var auction in nexMediator.Stream(new StreamAuctionsEndingSoon(),
 }
 ```
 
----
 
 ## 🧠 Notes
 
@@ -75,6 +75,7 @@ await foreach (var auction in nexMediator.Stream(new StreamAuctionsEndingSoon(),
 - They are supported natively by NexMediator and do not need special configuration
 - Behaviors like validation or logging still work on streamed handlers
 
----
 
 Streaming opens the door for responsive and reactive data flows in your CQRS architecture.
+
+Next step → [ASP.NET Core Integration](ASPNetCore-Integration.md)

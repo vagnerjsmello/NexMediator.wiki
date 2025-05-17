@@ -1,10 +1,15 @@
+<p align="left">
+  <img src="assets/logo-nexmediator.png" alt="NexMediator Logo" width="100"/>
+</p>
+
+
 # 🧩 Pipeline Behaviors
 
 NexMediator supports ordered, pluggable pipeline behaviors for cross-cutting concerns.
 
 Each behavior runs **before and/or after** the request handler. Behaviors are executed in the order you define when registering `AddNexMediator(...)`.
 
----
+
 
 ## 🔢 Execution Order Example
 
@@ -18,7 +23,7 @@ services.AddNexMediator(options =>
 });
 ```
 
----
+
 
 ## 🪵 LoggingBehavior<,>
 
@@ -50,7 +55,7 @@ NexMediator is agnostic about the logging provider. In the AuctionBoardGame samp
 - Azure Application Insights
 - Elastic (ELK), Seq, or others
 
----
+
 
 ## ✅ FluentValidationBehavior<,>
 
@@ -74,7 +79,7 @@ public class CreateAuctionValidator : AbstractValidator<CreateAuctionCommand>
 }
 ```
 
----
+
 
 ## 🧠 CachingBehavior<,>
 
@@ -115,7 +120,7 @@ This could be swapped for:
 
 Just implement `ICache`.
 
----
+
 
 ## 🔐 TransactionBehavior<,>
 
@@ -148,7 +153,7 @@ You could replace it with:
 
 As long as it implements `ITransactionManager`.
 
----
+
 
 ## ⚙️ Custom Behaviors
 
@@ -173,9 +178,9 @@ Then register:
 options.AddBehavior(typeof(CustomBehavior<,>), 99);
 ```
 
----
+
 
 Pipeline behaviors help enforce cross-cutting concerns with minimal boilerplate.  
 Combined with NexMediator’s ordering system and DI-first design, they give you full control over the request lifecycle.
 
-Next → [API Responses](API-Responses.md)
+Next → [Notifications](Notifications.md)

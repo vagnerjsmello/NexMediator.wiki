@@ -1,8 +1,34 @@
+<p align="left">
+  <img src="assets/logo-nexmediator.png" alt="NexMediator Logo" width="100"/>
+</p>
+
 # 🚀 Getting Started
 
-Welcome to **NexMediator**, a clean and extensible mediator engine for .NET that supports CQRS, pipelines, validation, caching, transactions and more.
+Welcome to **NexMediator**, is a clean, modular, and testable mediator engine for .NET 8+ applications. It provides:
 
----
+- ✅ Request / Command / Query handling with pipeline support
+- 📣 Parallel notification publishing
+- 📡 Async streaming with `IAsyncEnumerable<T>`
+- 🧱 Built-in behaviors for validation, logging, caching, and transactions
+- ⚡ Delegate caching via compiled expressions (no reflection)
+- 🔐 Full DI and scoped lifetime support
+- 🧪 Designed for unit testing and modular architecture (Clean Architecture / DDD)
+
+## 💡 Why the name “NexMediator”?
+
+**NexMediator** is short, modern, and meaningful:
+
+- **Nex**:
+  - **Next** → Represents evolution and improvement over existing tools like MediatR
+  - **Nexus** → A central coordination point, just like a mediator
+  - **Nex** → Clean, minimal and memorable
+
+- **Mediator**:
+  - Recognizable by .NET developers
+  - Communicates its role in CQRS and orchestration
+
+**Together: NexMediator** = A clean, testable, high-performance orchestration layer for modern .NET apps.
+
 
 ## 📦 What is NexMediator?
 
@@ -16,7 +42,7 @@ This is a **meta NuGet package** — it references and orchestrates the followin
 
 > 🧠 All you need to reference in your application is `NexMediator`.
 
----
+
 
 ## 📥 Installation
 
@@ -32,13 +58,10 @@ Or via NuGet Package Manager:
 Install-Package NexMediator
 ```
 
----
-
 ## 🛠️ Service Registration
 
 You can register NexMediator in your `Program.cs` using one of the following patterns:
 
----
 
 ### ✅ Minimal setup (no behaviors)
 
@@ -48,7 +71,7 @@ builder.Services.AddNexMediator();
 
 Registers only the core engine and handlers.
 
----
+
 
 ### ✅ Add selected behaviors
 
@@ -60,7 +83,7 @@ builder.Services.AddNexMediator(options =>
 });
 ```
 
----
+
 
 ### ✅ Register all built-in behaviors
 
@@ -74,7 +97,7 @@ builder.Services.AddNexMediator(options =>
 });
 ```
 
----
+
 
 ### ✅ Register all built-in behaviors and CustomBehavior
 
@@ -89,11 +112,11 @@ builder.Services.AddNexMediator(options =>
 });
 ```
 
----
+
 
 > 📌 Behaviors are executed in the order you define via the second argument (e.g. `order: 1`, `order: 2`, etc).
 
----
+
 
 ## 🧩 Default Behavior Execution Order
 
@@ -103,7 +126,7 @@ builder.Services.AddNexMediator(options =>
 | 2     | `FluentValidationBehavior<,>` |
 | 3     | `CachingBehavior<,>`        |
 | 4     | `TransactionBehavior<,>`    |
-| 5     | `CustomBehavior<,>`  (if exist...)  |
+| 5     | `CustomBehavior<,>`  (optional)  |
 
 ---
 
@@ -114,6 +137,6 @@ builder.Services.AddNexMediator(options =>
 - `INexStreamRequestHandler<TRequest, TItem>`
 - `IValidator<T>` from FluentValidation (if present)
 
----
+
 
 Next step → [Core Concepts](Core-Concepts.md)
