@@ -12,12 +12,14 @@ This wiki is based on the real `AuctionBoardGame` implementation, showcasing pro
 
 ## 📚 Wiki Sections
 
-- [Getting Started](Getting-Started.md)
-- [Core Concepts](Core-Concepts.md)
-- [Command & Query Examples](Examples.md)
-- [Behaviors and Middleware](Behaviors-and-Pipeline.md)
-- [Notifications](Notifications.md)
-- [Streaming](Streaming.md)
-- [ASP.NET Core Integration](ASPNetCore-Integration.md)
-- [Contributing](Contributing.md)
+- [Home](Home)
+- [Getting Started](Getting-Started)
+- [Core Concepts](Core-Concepts)
+- [Command & Query Examples](Examples)
+- [Behaviors and Middleware](Behaviors-and-Pipeline)
+- [Notifications](Notifications)
+- [Streaming](Streaming)
+- [ASP.NET Core Integration](ASPNetCore-Integration)
+- [Contributing](Contributing)
+
 
