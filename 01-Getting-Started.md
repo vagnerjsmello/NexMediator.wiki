@@ -139,4 +139,4 @@ builder.Services.AddNexMediator(options =>
 
 
 
-Next step → [Core Concepts](Core-Concepts.md)
+Next step → [Core Concepts](02-Core-Concepts)

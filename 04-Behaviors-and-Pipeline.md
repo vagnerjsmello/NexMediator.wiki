@@ -183,4 +183,4 @@ options.AddBehavior(typeof(CustomBehavior<,>), 99);
 Pipeline behaviors help enforce cross-cutting concerns with minimal boilerplate.  
 Combined with NexMediator’s ordering system and DI-first design, they give you full control over the request lifecycle.
 
-Next → [Notifications](Notifications.md)
+Next → [Notifications](05-Notifications)

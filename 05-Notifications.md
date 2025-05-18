@@ -141,4 +141,4 @@ NexMediator will find and invoke it automatically.
 
 Notifications are powerful for triggering side effects and decoupling responsibilities from request handlers.
 
-Next → [Streaming](Streaming.md)
+Next → [Streaming](06-Streaming)

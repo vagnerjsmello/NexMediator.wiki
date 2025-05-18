@@ -78,4 +78,4 @@ await foreach (var auction in nexMediator.Stream(new StreamAuctionsEndingSoon(),
 
 Streaming opens the door for responsive and reactive data flows in your CQRS architecture.
 
-Next step → [ASP.NET Core Integration](ASPNetCore-Integration.md)
+Next step → [ASP.NET Core Integration](07-ASPNetCore-Integration)

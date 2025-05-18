@@ -245,4 +245,4 @@ public class GetAllAuctionsValidator : AbstractValidator<GetAllAuctionsQuery>
 
 
 
-Next → [Behaviors and Middleware](Behaviors-and-Pipeline.md)
+Next → [Behaviors and Middleware](04-Behaviors-and-Pipeline)

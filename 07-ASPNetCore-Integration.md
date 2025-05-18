@@ -100,4 +100,4 @@ var result = await nexMediator.Send(new CreateAuctionCommand(...));
 - Works in hosted services, background jobs, tests, or microservices
 - Behaviors and pipeline run exactly the same in all environments
 
-Next step → [Contributing](Contributing.md)
+Next step → [Contributing](08-Contributing)
